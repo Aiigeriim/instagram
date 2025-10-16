@@ -11,7 +11,7 @@ from webapp.models import Post
 
 class PostCreate(CreateView):
     form_class = PostForm
-    template_name = 'post-create.html'
+    template_name = 'posts/post-create.html'
 
     def form_valid(self, form):
         form.instance.author = self.request.user
@@ -19,7 +19,7 @@ class PostCreate(CreateView):
 
 
 class PostDetail(DetailView):
-    template_name = 'post-detail.html'
+    template_name = 'posts/post-detail.html'
 
     def get_queryset(self):
         return Post.objects.all()

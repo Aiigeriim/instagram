@@ -28,10 +28,12 @@
           {% else %}
               <a style="text-decoration: none" href="{% url 'webapp:post_like' post.pk %}"><i class="bi bi-heart">  {{ post.like_users.count }}</i></a>
           {% endif %}
-          <a style="text-decoration: none" href=""><i class="bi bi-chat"></i></a>
+          <a style="text-decoration: none" href="{% url 'webapp:comment_add' post.pk %}"><i class="bi bi-chat">{{ post.comments.count }}</i></a>
       </div>
-    <h6 class="card-title">@{{ post.author }} </h6>
-    <p class="card-text">{{ post.caption }}</p>
+    <h6 class="card-title">@{{ post.author }}  <span>{{ post.caption }}</span></h6>
+      {% for comment in post.comments.all %}
+          <p class="card-text">@{{ comment.author }} {{ comment }}</p>
+      {% endfor %}
     <p class="card-text"><small class="text-body-secondary">{{ days_ago.days }} дней назад</small></p>
   </div>
 </div>
