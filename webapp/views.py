@@ -1,4 +1,8 @@
+from django.http import HttpResponseRedirect
+from django.shortcuts import get_object_or_404
+from django.urls import reverse
 from django.utils import timezone
+from django.views import View
 from django.views.generic import CreateView, DetailView
 
 from webapp.forms import PostForm
@@ -24,3 +28,16 @@ class PostDetail(DetailView):
         context = super().get_context_data(**kwargs)
         context["days_ago"] = timezone.now() - self.object.created
         return context
+
+
+class PostLike(View):
+
+    def get(self, request, *args, **kwargs):
+        post = get_object_or_404(Post, pk=self.kwargs['pk'])
+        if request.user in post.like_users.all():
+            post.like_users.remove(request.user)
+        else:
+            post.like_users.add(request.user)
+        return HttpResponseRedirect(self.request.GET.get('next', reverse('webapp:post_view', kwargs={'pk': post.pk})))
+
+

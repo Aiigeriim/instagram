@@ -23,8 +23,11 @@
   <img src="{{ post.image.url }}" class="card-img-top" alt="...">
   <div class="card-body">
       <div>
-          <a style="text-decoration: none" href=""><i class="bi bi-heart"></i></a>
-          <a style="text-decoration: none" href=""><i class="bi bi-heart-fill"></i></a>
+          {% if request.user in post.like_users.all  %}
+              <a style="text-decoration: none" href="{% url 'webapp:post_like' post.pk %}"><i class="bi bi-heart-fill">  {{ post.like_users.count }}</i></a>
+          {% else %}
+              <a style="text-decoration: none" href="{% url 'webapp:post_like' post.pk %}"><i class="bi bi-heart">  {{ post.like_users.count }}</i></a>
+          {% endif %}
           <a style="text-decoration: none" href=""><i class="bi bi-chat"></i></a>
       </div>
     <h6 class="card-title">@{{ post.author }} </h6>
