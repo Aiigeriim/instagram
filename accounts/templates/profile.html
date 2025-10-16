@@ -1,0 +1,51 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+    <div class="card mb-3" style="max-width: 740px;">
+  <div class="row g-0">
+    <div class="col-md-4">
+        <img src="{{ user_obj.avatar.url }}" class="img-fluid rounded-circle" alt="...">
+    </div>
+    <div class="col-md-8">
+      <div class="card-body">
+        <h6 class="card-title">@{{ user_obj.username}}</h6><p></p>
+          <a href="#" type="button" class="btn btn-outline-dark">Редактировать профиль</a>
+
+          <ul class="nav justify-content-center">
+  <li class="nav-item">
+    <a class="nav-link" href="#">Публикаций</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="#">Подписчики</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="#">Подписки</a>
+  </li>
+</ul>
+
+        <p class="card-text">@{{ user_obj.username}}</p>
+        <p class="card-text"><small class="text-body-secondary">Some lifestyle some days</small></p>
+    <a class="nav-link" href='{% url 'webapp:post_add' %}'><i class="bi bi-image"></i></a>
+
+      </div>
+    </div>
+  </div>
+</div>
+
+     <div class="card-group" style="width: auto" >
+     {% for post in user_obj.posts.all %}
+    <div class="card" style="max-width: 18rem;">
+    <a href="{% url 'webapp:post_view'  post.pk %}">
+    <img src="{{ post.image.url }}" class="card-img-top" alt="...">
+         </a>
+  </div>
+    {% empty %}
+    Публикаций еще не было
+    {% endfor %}
+    </div>
+
+
+
+
+{% endblock %}
