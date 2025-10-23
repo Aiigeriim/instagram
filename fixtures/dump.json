@@ -1,0 +1,122 @@
+[
+{
+    "model": "webapp.post",
+    "pk": 1,
+    "fields": {
+        "created": "2025-10-13T18:43:22.191Z",
+        "updated": "2025-10-23T10:47:51.105Z",
+        "image": "posts/digital-nomad-in-bali-thumbnail.webp",
+        "caption": "وَالْمَجْدَ إِلَى الأَبَدِ hkkihu",
+        "author": 1,
+        "like_users": [
+            1
+        ]
+    }
+},
+{
+    "model": "webapp.post",
+    "pk": 3,
+    "fields": {
+        "created": "2025-10-13T19:26:47.896Z",
+        "updated": "2025-10-13T19:26:47.896Z",
+        "image": "posts/serfing-devushki.jpg",
+        "caption": "erbhtbb",
+        "author": 1,
+        "like_users": []
+    }
+},
+{
+    "model": "webapp.post",
+    "pk": 4,
+    "fields": {
+        "created": "2025-10-15T16:28:43.719Z",
+        "updated": "2025-10-15T16:28:43.719Z",
+        "image": "posts/sport-serfing-devushka-volna-1218890.jpg",
+        "caption": "وَلاَ تُدْخِلْنَا فِي تَجْرِبَةٍ ،لَكِنْ نَجِّنَا",
+        "author": 1,
+        "like_users": []
+    }
+},
+{
+    "model": "webapp.post",
+    "pk": 6,
+    "fields": {
+        "created": "2025-10-20T20:31:53.772Z",
+        "updated": "2025-10-20T20:31:53.772Z",
+        "image": "posts/istockphoto-1436913463-612x612_PQNUkOD.jpg",
+        "caption": "iouhjbmnkl",
+        "author": 22,
+        "like_users": [
+            22
+        ]
+    }
+},
+{
+    "model": "webapp.post",
+    "pk": 7,
+    "fields": {
+        "created": "2025-10-22T17:44:19.313Z",
+        "updated": "2025-10-22T17:44:19.313Z",
+        "image": "posts/istockphoto-1436913463-612x612_jbxaqsg.jpg",
+        "caption": ";lkjhnm,.k",
+        "author": 23,
+        "like_users": []
+    }
+},
+{
+    "model": "webapp.post",
+    "pk": 8,
+    "fields": {
+        "created": "2025-10-22T18:54:05.376Z",
+        "updated": "2025-10-22T18:54:05.376Z",
+        "image": "posts/istockphoto-1436913463-612x612_3u5bkVo.jpg",
+        "caption": "iuyhgjkmlj",
+        "author": 23,
+        "like_users": []
+    }
+},
+{
+    "model": "webapp.comment",
+    "pk": 2,
+    "fields": {
+        "created": "2025-10-16T17:51:58.239Z",
+        "updated": "2025-10-16T17:51:58.239Z",
+        "comment": "ASUS TUF Gaming A15 FA506NF_FA506NF",
+        "post": 1,
+        "author": 1
+    }
+},
+{
+    "model": "webapp.comment",
+    "pk": 3,
+    "fields": {
+        "created": "2025-10-16T18:21:38.540Z",
+        "updated": "2025-10-16T18:21:38.540Z",
+        "comment": "From its very beginnings the Internet became a crucial part of each and any infrastructure.",
+        "post": 1,
+        "author": 1
+    }
+},
+{
+    "model": "webapp.comment",
+    "pk": 4,
+    "fields": {
+        "created": "2025-10-20T20:32:06.804Z",
+        "updated": "2025-10-20T20:32:06.804Z",
+        "comment": ";llkjhbmn ,.l;kmm",
+        "post": 6,
+        "author": 22
+    }
+},
+{
+    "model": "webapp.comment",
+    "pk": 5,
+    "fields": {
+        "created": "2025-10-22T20:50:25.617Z",
+        "updated": "2025-10-22T20:50:25.617Z",
+        "comment": "lkuhyjbnjkmljk",
+        "post": 7,
+        "author": 23
+    }
+}
+]

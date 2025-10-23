@@ -1,0 +1,531 @@
+[
+{
+    "model": "accounts.myuser",
+    "pk": 1,
+    "fields": {
+        "password": "pbkdf2_sha256$1000000$0xagJGHp14eiC3Xc2vH8XY$6ZoHp+cFI15vQQW2/6BIEnF1Y4tmN7IYSF7xghlLdi4=",
+        "last_login": "2025-10-23T10:46:45.683Z",
+        "is_superuser": false,
+        "username": "bob",
+        "first_name": "bob",
+        "last_name": "",
+        "email": "bob@example.com",
+        "is_staff": false,
+        "is_active": true,
+        "date_joined": "2025-10-11T18:17:55.401Z",
+        "avatar": "avatars/istockphoto-1436913463-612x612.jpg",
+        "description": "",
+        "phone": "123",
+        "gender": "Male",
+        "groups": [],
+        "user_permissions": [],
+        "followers": [
+            23
+        ]
+    }
+},
+{
+    "model": "accounts.myuser",
+    "pk": 2,
+    "fields": {
+        "password": "pbkdf2_sha256$1000000$k1P7soX4zLEZr0f0lJhD11$a5WxaiI89hXc3/tqDyuYKG/kJnjNWfCAmw8egN3SdvE=",
+        "last_login": "2025-10-22T23:49:14.527Z",
+        "is_superuser": false,
+        "username": "asus",
+        "first_name": "asus",
+        "last_name": "",
+        "email": "giggle@example.com",
+        "is_staff": false,
+        "is_active": true,
+        "date_joined": "2025-10-20T19:10:54.074Z",
+        "avatar": "avatars/333352060957385.jpg",
+        "description": "",
+        "phone": null,
+        "gender": "Male",
+        "groups": [],
+        "user_permissions": [],
+        "followers": [
+            23
+        ]
+    }
+},
+{
+    "model": "accounts.myuser",
+    "pk": 3,
+    "fields": {
+        "password": "pbkdf2_sha256$1000000$Rn2iGD5BUkjRxRVn65sHOa$V3vfG+Z1/Wdar2LMrzYFNDYUturGDL/A7EyTm127SVg=",
+        "last_login": "2025-10-22T23:09:36.192Z",
+        "is_superuser": false,
+        "username": "developer",
+        "first_name": "developer",
+        "last_name": "",
+        "email": "developer@example.com",
+        "is_staff": false,
+        "is_active": true,
+        "date_joined": "2025-10-20T19:14:21.176Z",
+        "avatar": "avatars/sport-serfing-devushka-volna-1218890.jpg",
+        "description": "",
+        "phone": null,
+        "gender": "Male",
+        "groups": [],
+        "user_permissions": [],
+        "followers": [
+            15
+        ]
+    }
+},
+{
+    "model": "accounts.myuser",
+    "pk": 4,
+    "fields": {
+        "password": "pbkdf2_sha256$1000000$7WwuTChfIm99cVm2UG6FJF$g0aqFjZotjogzQt5JCpGJJ12CYu0JgQmwCzRYfcdAWw=",
+        "last_login": "2025-10-20T19:16:33.360Z",
+        "is_superuser": false,
+        "username": "lead",
+        "first_name": "lead",
+        "last_name": "",
+        "email": "smile@example.com",
+        "is_staff": false,
+        "is_active": true,
+        "date_joined": "2025-10-20T19:16:32.173Z",
+        "avatar": "avatars/depositphotos_215725164-stock-photo-woman-surfboard-ride-wave-woman.jpg",
+        "description": "",
+        "phone": null,
+        "gender": "Female",
+        "groups": [],
+        "user_permissions": [],
+        "followers": [
+            15
+        ]
+    }
+},
+{
+    "model": "accounts.myuser",
+    "pk": 5,
+    "fields": {
+        "password": "pbkdf2_sha256$1000000$yjdL8AvbYlyfaJDeHkHzOa$S0cjjMcC5s7LieWLTTenRdODDsfqbKXYfHbbHOiw8tI=",
+        "last_login": "2025-10-20T19:17:49.090Z",
+        "is_superuser": false,
+        "username": "lily",
+        "first_name": "lily",
+        "last_name": "",
+        "email": "milk@example.com",
+        "is_staff": false,
+        "is_active": true,
+        "date_joined": "2025-10-20T19:17:48.069Z",
+        "avatar": "avatars/tmb_53420_4663.jpg",
+        "description": "",
+        "phone": null,
+        "gender": "Female",
+        "groups": [],
+        "user_permissions": [],
+        "followers": [
+            15,
+            3
+        ]
+    }
+},
+{
+    "model": "accounts.myuser",
+    "pk": 6,
+    "fields": {
+        "password": "pbkdf2_sha256$1000000$oFcvDvL0JmabDBvrwfwAp9$RxIB/hhAeg8dVzx3TmePc6+BQjOwHlkHaowAcQC3b94=",
+        "last_login": "2025-10-20T19:22:35.007Z",
+        "is_superuser": false,
+        "username": "home",
+        "first_name": "",
+        "last_name": "",
+        "email": "home@example.com",
+        "is_staff": false,
+        "is_active": true,
+        "date_joined": "2025-10-20T19:22:34.217Z",
+        "avatar": "avatars/istockphoto-1436913463-612x612_Z90ieJF.jpg",
+        "description": "",
+        "phone": null,
+        "gender": "Female",
+        "groups": [],
+        "user_permissions": [],
+        "followers": [
+            3
+        ]
+    }
+},
+{
+    "model": "accounts.myuser",
+    "pk": 7,
+    "fields": {
+        "password": "pbkdf2_sha256$1000000$MllxmWt2K4h7fEBARY3YEf$0DHxNjfZXXd/E9gp74Ky0PpP1qkbgM5lZ2uw3M1/YCg=",
+        "last_login": "2025-10-20T19:27:15.487Z",
+        "is_superuser": false,
+        "username": "login",
+        "first_name": "login",
+        "last_name": "",
+        "email": "login@example.com",
+        "is_staff": false,
+        "is_active": true,
+        "date_joined": "2025-10-20T19:27:14.424Z",
+        "avatar": "avatars/istockphoto-1436913463-612x612_rDPyUo2.jpg",
+        "description": "",
+        "phone": null,
+        "gender": "Female",
+        "groups": [],
+        "user_permissions": [],
+        "followers": []
+    }
+},
+{
+    "model": "accounts.myuser",
+    "pk": 8,
+    "fields": {
+        "password": "pbkdf2_sha256$1000000$pRAMV8rp9mzWQFoURYaZ4X$BP419lN6ufeONlbh9JD7f3LWapdZg7Wd7nOWLrzT1fg=",
+        "last_login": "2025-10-20T19:29:11.448Z",
+        "is_superuser": false,
+        "username": "insta",
+        "first_name": "insta",
+        "last_name": "",
+        "email": "insta@example.com",
+        "is_staff": false,
+        "is_active": true,
+        "date_joined": "2025-10-20T19:29:10.447Z",
+        "avatar": "avatars/devushka-serfing-surfing-doska_1.jpg",
+        "description": "",
+        "phone": null,
+        "gender": "Female",
+        "groups": [],
+        "user_permissions": [],
+        "followers": [
+            2
+        ]
+    }
+},
+{
+    "model": "accounts.myuser",
+    "pk": 9,
+    "fields": {
+        "password": "pbkdf2_sha256$1000000$TvZ3l7kzsM8wMGcQ90kg8T$57M4l0/NVuYCdn8xVgiVz1Emn6sxpN3aS2g2HH3tt1A=",
+        "last_login": "2025-10-20T19:31:50.946Z",
+        "is_superuser": false,
+        "username": "user",
+        "first_name": "user",
+        "last_name": "",
+        "email": "user@example.com",
+        "is_staff": false,
+        "is_active": true,
+        "date_joined": "2025-10-20T19:31:49.863Z",
+        "avatar": "avatars/istockphoto-1436913463-612x612_AHjP0ho.jpg",
+        "description": "",
+        "phone": null,
+        "gender": "Female",
+        "groups": [],
+        "user_permissions": [],
+        "followers": []
+    }
+},
+{
+    "model": "accounts.myuser",
+    "pk": 10,
+    "fields": {
+        "password": "pbkdf2_sha256$1000000$oJNeR6TFdDk8LOUhsy0kW6$eRFDB//PymYu7g5gQWyqAetv3iBA7YBEwq2n+f/bR6w=",
+        "last_login": "2025-10-20T19:33:12.592Z",
+        "is_superuser": false,
+        "username": "user1",
+        "first_name": "user1",
+        "last_name": "",
+        "email": "user1@example.com",
+        "is_staff": false,
+        "is_active": true,
+        "date_joined": "2025-10-20T19:33:11.808Z",
+        "avatar": "avatars/serfing-devushka-pod-volnoy.jpg",
+        "description": "",
+        "phone": null,
+        "gender": "Female",
+        "groups": [],
+        "user_permissions": [],
+        "followers": []
+    }
+},
+{
+    "model": "accounts.myuser",
+    "pk": 11,
+    "fields": {
+        "password": "pbkdf2_sha256$1000000$KGxHkPfxqDLqC2aG3LRuFu$XSIkDM4jJ2D0wEsdWwjU9mdJtBhhZzHL7HSKMLSZrRM=",
+        "last_login": "2025-10-20T19:35:48.622Z",
+        "is_superuser": false,
+        "username": "name",
+        "first_name": "name",
+        "last_name": "",
+        "email": "name@example.com",
+        "is_staff": false,
+        "is_active": true,
+        "date_joined": "2025-10-20T19:35:47.824Z",
+        "avatar": "avatars/sport-serfing-devushka-volna-1218890_uZFlqF1.jpg",
+        "description": "",
+        "phone": null,
+        "gender": "Female",
+        "groups": [],
+        "user_permissions": [],
+        "followers": []
+    }
+},
+{
+    "model": "accounts.myuser",
+    "pk": 12,
+    "fields": {
+        "password": "pbkdf2_sha256$1000000$FWG6adeDyP35VM7spBjV1U$3jzd7hPxhKjP45o2aiRZ3dTTVxy8nwmZXvFwwiBi60g=",
+        "last_login": "2025-10-20T19:37:54.650Z",
+        "is_superuser": false,
+        "username": "email",
+        "first_name": "email",
+        "last_name": "",
+        "email": "email@example.com",
+        "is_staff": false,
+        "is_active": true,
+        "date_joined": "2025-10-20T19:37:53.571Z",
+        "avatar": "avatars/tmb_53420_4663_JYbrBEo.jpg",
+        "description": "",
+        "phone": null,
+        "gender": "Female",
+        "groups": [],
+        "user_permissions": [],
+        "followers": []
+    }
+},
+{
+    "model": "accounts.myuser",
+    "pk": 13,
+    "fields": {
+        "password": "pbkdf2_sha256$1000000$kKkipBJb0TIhuovjLPlng3$CknzwG3iCx3x73ME8c2RComn0FRiEDdVX0naSpTyW3Y=",
+        "last_login": "2025-10-20T19:40:10.863Z",
+        "is_superuser": false,
+        "username": "dress",
+        "first_name": "dress",
+        "last_name": "",
+        "email": "dress@example.com",
+        "is_staff": false,
+        "is_active": true,
+        "date_joined": "2025-10-20T19:40:09.858Z",
+        "avatar": "avatars/serfing-devushki.jpg",
+        "description": "",
+        "phone": null,
+        "gender": "Female",
+        "groups": [],
+        "user_permissions": [],
+        "followers": []
+    }
+},
+{
+    "model": "accounts.myuser",
+    "pk": 15,
+    "fields": {
+        "password": "pbkdf2_sha256$1000000$e4JbAA8MOtxb0weyJPLmgn$ZdxFGPVbiBMnwxRHGpIuyglsFOCo41Bk0by7iAMfzHI=",
+        "last_login": "2025-10-21T07:52:08.165Z",
+        "is_superuser": false,
+        "username": "love",
+        "first_name": "love",
+        "last_name": "",
+        "email": "love@examle.com",
+        "is_staff": false,
+        "is_active": true,
+        "date_joined": "2025-10-20T19:46:04.610Z",
+        "avatar": "avatars/sport-serfing-devushka-volna-1218890_rcvu3bY.jpg",
+        "description": "",
+        "phone": null,
+        "gender": "Female",
+        "groups": [],
+        "user_permissions": [],
+        "followers": [
+            23
+        ]
+    }
+},
+{
+    "model": "accounts.myuser",
+    "pk": 16,
+    "fields": {
+        "password": "pbkdf2_sha256$1000000$tSIMMysjJsU43iqUPwocyw$lRvi8sQz6OEFIv/hdSFZ8Tq2zzv3wbVk2/nF9B2STXc=",
+        "last_login": "2025-10-20T19:49:37.441Z",
+        "is_superuser": false,
+        "username": "moon",
+        "first_name": "moon",
+        "last_name": "",
+        "email": "moon@example.com",
+        "is_staff": false,
+        "is_active": true,
+        "date_joined": "2025-10-20T19:49:36.401Z",
+        "avatar": "avatars/istockphoto-1436913463-612x612_ssuGKm2.jpg",
+        "description": "",
+        "phone": null,
+        "gender": "Female",
+        "groups": [],
+        "user_permissions": [],
+        "followers": []
+    }
+},
+{
+    "model": "accounts.myuser",
+    "pk": 17,
+    "fields": {
+        "password": "pbkdf2_sha256$1000000$hp7N5ME7o7WhJr4kbVO9jL$P1cZr2kg5mfbEeh517acWUxkxAnwFqlilhbRZFYceIc=",
+        "last_login": "2025-10-20T19:52:12.125Z",
+        "is_superuser": false,
+        "username": "sun",
+        "first_name": "sun",
+        "last_name": "",
+        "email": "sun@example.com",
+        "is_staff": false,
+        "is_active": true,
+        "date_joined": "2025-10-20T19:52:10.946Z",
+        "avatar": "avatars/333352060957385_XsPeAq8.jpg",
+        "description": "",
+        "phone": null,
+        "gender": "Female",
+        "groups": [],
+        "user_permissions": [],
+        "followers": []
+    }
+},
+{
+    "model": "accounts.myuser",
+    "pk": 18,
+    "fields": {
+        "password": "pbkdf2_sha256$1000000$3ORY04ozadcKa1tqabdi64$Ocal8a5ImbPPvdzrs5ENcdWuSRrlJPuHTrQsyxiFGBw=",
+        "last_login": "2025-10-20T19:54:33.291Z",
+        "is_superuser": false,
+        "username": "joy",
+        "first_name": "joy",
+        "last_name": "",
+        "email": "joy@example.com",
+        "is_staff": false,
+        "is_active": true,
+        "date_joined": "2025-10-20T19:54:32.161Z",
+        "avatar": "avatars/depositphotos_215725164-stock-photo-woman-surfboard-ride-wave-woman_GpSU2F9.jpg",
+        "description": "",
+        "phone": null,
+        "gender": "Male",
+        "groups": [],
+        "user_permissions": [],
+        "followers": []
+    }
+},
+{
+    "model": "accounts.myuser",
+    "pk": 19,
+    "fields": {
+        "password": "pbkdf2_sha256$1000000$rpx94Z3vHk5M16MNFAl5O2$v3NX9ZTGPQjExO3TNuOZ6rnI3JCrXshC61Q+Vi0TG5w=",
+        "last_login": "2025-10-20T20:00:07.480Z",
+        "is_superuser": false,
+        "username": "time",
+        "first_name": "time",
+        "last_name": "",
+        "email": "time@example.com",
+        "is_staff": false,
+        "is_active": true,
+        "date_joined": "2025-10-20T20:00:06.482Z",
+        "avatar": "avatars/depositphotos_215725164-stock-photo-woman-surfboard-ride-wave-woman_wHMQOQk.jpg",
+        "description": "",
+        "phone": null,
+        "gender": "Female",
+        "groups": [],
+        "user_permissions": [],
+        "followers": []
+    }
+},
+{
+    "model": "accounts.myuser",
+    "pk": 20,
+    "fields": {
+        "password": "pbkdf2_sha256$1000000$Wah00CLIPMfGFubnBlR3P9$AHHVV7KkLy79wBRB3sHFzAm7W0vaOordU/J3guYjRSQ=",
+        "last_login": "2025-10-20T20:04:06.897Z",
+        "is_superuser": false,
+        "username": "cloud",
+        "first_name": "cloud",
+        "last_name": "",
+        "email": "cloud@example.com",
+        "is_staff": false,
+        "is_active": true,
+        "date_joined": "2025-10-20T20:04:05.760Z",
+        "avatar": "avatars/serfing-devushka-pod-volnoy_q6L59Gw.jpg",
+        "description": "",
+        "phone": null,
+        "gender": "Female",
+        "groups": [],
+        "user_permissions": [],
+        "followers": []
+    }
+},
+{
+    "model": "accounts.myuser",
+    "pk": 21,
+    "fields": {
+        "password": "pbkdf2_sha256$1000000$eCIZF4pUvs7MusXepA8WZ9$9gvyAuCycuIsD2YVPmmCOhiceJ44jAiXA/USnpthgm0=",
+        "last_login": "2025-10-20T20:29:30.622Z",
+        "is_superuser": false,
+        "username": "manager",
+        "first_name": "manager",
+        "last_name": "",
+        "email": "manager@example.com",
+        "is_staff": false,
+        "is_active": true,
+        "date_joined": "2025-10-20T20:29:29.550Z",
+        "avatar": "avatars/serfing-devushki_95SLYaC.jpg",
+        "description": "",
+        "phone": null,
+        "gender": "Female",
+        "groups": [],
+        "user_permissions": [],
+        "followers": [
+            23
+        ]
+    }
+},
+{
+    "model": "accounts.myuser",
+    "pk": 22,
+    "fields": {
+        "password": "pbkdf2_sha256$1000000$T2v7tGMSwTLLivr5CVxkyj$QjN9dmYfrQadz0ayr9afQCZmRwYkF3OSvsvnIGjofJw=",
+        "last_login": "2025-10-20T20:31:24.791Z",
+        "is_superuser": false,
+        "username": "book",
+        "first_name": "book",
+        "last_name": "",
+        "email": "book@example.com",
+        "is_staff": false,
+        "is_active": true,
+        "date_joined": "2025-10-20T20:31:23.756Z",
+        "avatar": "avatars/serfing-devushki_RGLX7Cs.jpg",
+        "description": "",
+        "phone": null,
+        "gender": "Female",
+        "groups": [],
+        "user_permissions": [],
+        "followers": [
+            23
+        ]
+    }
+},
+{
+    "model": "accounts.myuser",
+    "pk": 23,
+    "fields": {
+        "password": "pbkdf2_sha256$1000000$KCHUQEXbFWusdnQK5jXQB8$S1jz3lfe25AD9Zkt3Qb1glXCMK0hCggMjycDlHKi3ig=",
+        "last_login": "2025-10-21T08:27:30.977Z",
+        "is_superuser": false,
+        "username": "mom",
+        "first_name": "mom",
+        "last_name": "",
+        "email": "mom@example.com",
+        "is_staff": false,
+        "is_active": true,
+        "date_joined": "2025-10-21T08:27:29.910Z",
+        "avatar": "avatars/serfing-devushki_eE3yKo7.jpg",
+        "description": "ljhnjk",
+        "phone": null,
+        "gender": "Female",
+        "groups": [],
+        "user_permissions": [],
+        "followers": [
+            2
+        ]
+    }
+}
+]
