@@ -13,6 +13,7 @@ https://docs.djangoproject.com/en/5.2/ref/settings/
 from pathlib import Path
 import os
 import environ
+from django.contrib.auth import get_user_model
 
 env = environ.Env()
 
@@ -140,6 +141,6 @@ AUTH_USER_MODEL = 'accounts.MyUser'
 MEDIA_ROOT = Path.joinpath(BASE_DIR, 'uploads')
 MEDIA_URL = '/media/'
 
-# LOGIN_URL = 'accounts:login'
-# LOGIN_REDIRECT_URL = 'webapp:project_list'
-# LOGOUT_REDIRECT_URL = 'webapp:project_list'
+LOGIN_URL = 'accounts:login'
+LOGIN_REDIRECT_URL = 'webapp:posts_list'
+LOGOUT_REDIRECT_URL = 'accounts:login'

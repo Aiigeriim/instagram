@@ -1,51 +1,61 @@
 {% extends 'base.html' %}
 
 {% block content %}
-
     <div class="card mb-3" style="max-width: 740px;">
   <div class="row g-0">
-    <div class="col-md-4">
-        <img src="{{ user_obj.avatar.url }}" class="img-fluid rounded-circle" alt="...">
+    <div class="col-md-4 align-middle">
+        <img src="{{ user_obj.avatar.url }}" class="img-fluid rounded-circle " alt="...">
     </div>
     <div class="col-md-8">
       <div class="card-body">
-        <h6 class="card-title">@{{ user_obj.username}}</h6><p></p>
-          <a href="#" type="button" class="btn btn-outline-dark">Редактировать профиль</a>
+          <h6 class="card-title">@{{ user_obj.username}}</h6>
+          {% if user.is_authenticated and request.user == user_obj %}
+              <a href="{% url 'accounts:profile_update' user_obj.pk %}" type="button" class="btn btn-outline-dark">Редактировать профиль</a>
+          {% else %}
+
+              {% if request.user in user_obj.followers.all %}
+                  <a href="{% url 'accounts:follow' user_obj.pk %}" type="button" class="btn btn-outline-dark">Отписаться</a>
+              {% else %}
+                  <a href="{% url 'accounts:follow' user_obj.pk %}" type="button" class="btn btn-outline-dark">Подписаться</a>
+              {% endif %}
+          {% endif %}
+
+
 
           <ul class="nav justify-content-center">
-  <li class="nav-item">
-    <a class="nav-link" href="#">Публикаций</a>
-  </li>
-  <li class="nav-item">
-    <a class="nav-link" href="#">Подписчики</a>
-  </li>
-  <li class="nav-item">
-    <a class="nav-link" href="#">Подписки</a>
-  </li>
-</ul>
+              <li class="nav-item">
+                <a class="nav-link" href="{% url 'accounts:profile' user_obj.pk %}">Публикаций {{ user_obj.posts.count }}</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="{% url 'accounts:followers' user_obj.pk %}">Подписчики {{ user_obj.followers.count }}</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="{% url 'accounts:followings' user_obj.pk %}">Подписки  {{ user_obj.following.count }}</a>
+              </li>
+          </ul>
 
-        <p class="card-text">@{{ user_obj.username}}</p>
-        <p class="card-text"><small class="text-body-secondary">Some lifestyle some days</small></p>
-    <a class="nav-link" href='{% url 'webapp:post_add' %}'><i class="bi bi-image"></i></a>
+        <p class="card-text">{{ user_obj.first_name}}</p>
+        <p class="card-text"><small class="text-body-secondary">{{ user_obj.description}}</small></p>
+        <p class="card-text">Пол - <small class="text-body-secondary">{{ user_obj.get_gender_display }}</small></p>
+        <p class="card-text">Email - <small class="text-body-secondary">{{ user_obj.email }}</small></p>
+
+      {% if request.user == user_obj %}
+          <a class="nav-link" href='{% url 'webapp:post_add' %}'><i class="bi bi-image"></i></a>
+      {% endif %}
 
       </div>
     </div>
   </div>
 </div>
-
-     <div class="card-group" style="width: auto" >
-     {% for post in user_obj.posts.all %}
-    <div class="card" style="max-width: 18rem;">
-    <a href="{% url 'webapp:post_view'  post.pk %}">
-    <img src="{{ post.image.url }}" class="card-img-top" alt="...">
-         </a>
-  </div>
-    {% empty %}
-    Публикаций еще не было
-    {% endfor %}
+    <div class="card-group" style="width: auto" >
+        {% for post in user_obj.posts.all %}
+            <div class="card" style="max-width: 18rem;">
+                <a href="{% url 'webapp:post_view'  post.pk %}">
+                    <img src="{{ post.image.url }}" class="card-img-top" alt="...">
+                </a>
+            </div>
+        {% empty %}
+            Публикаций еще не было
+        {% endfor %}
     </div>
-
-
-
-
 {% endblock %}

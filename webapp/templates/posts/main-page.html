@@ -1,0 +1,22 @@
+{% extends 'base.html' %}
+
+{% block title %}
+    <title>Главная</title>
+{% endblock %}
+
+{% block content %}
+{#    {% for post in user.followings.posts.all  %}#}
+    {% for post in posts  %}
+        <div class="card" style="width: 18rem;">
+            <a href="">
+                <img src="{{ post.image.url }}" class="card-img-top" alt="Фото публикации">
+            </a>
+        </div>
+
+        {% empty %}
+
+       <p>Публикаций пока нет</p>
+
+    {% endfor %}
+
+{% endblock %}

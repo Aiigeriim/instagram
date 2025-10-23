@@ -1,0 +1,19 @@
+{% extends 'base.html' %}
+
+{% block title %}
+    <title>Подписчики</title>
+{% endblock %}
+
+
+
+{% block content %}
+{#    {% include 'partial/profile_view.html' %}#}
+    <h6>Подписчики</h6>
+    {% for f in followers %}
+         <div class="card" style="width: 18rem;">
+            <a style="text-decoration: none" class="" href="{% url 'accounts:profile' f.pk %}">@{{ f.username }}</a>
+        </div>
+        {% empty %}
+        Подписчиков пока нет
+    {% endfor %}
+{% endblock %}

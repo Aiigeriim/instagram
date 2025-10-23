@@ -1,0 +1,31 @@
+{% extends 'base.html' %}
+
+{% block title %}
+    <title>Пользователи</title>
+{% endblock %}
+
+
+
+{% block content %}
+{#    {% include 'partial/profile_view.html' %}#}
+    <h6>Пользователи</h6>
+{##}
+{#    <form class="d-flex" role="search" action="{% url 'accounts:users' %}" method="get">#}
+{#          <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>#}
+{#          <button class="btn btn-outline-success" type="submit">Найти</button>#}
+{#    </form>#}
+
+{##}
+    <form class="d-flex" action="{% url 'accounts:users' %}" method="get">
+        {{ search_form.search }}
+        <button class="btn btn-outline-success">Найти</button>
+    </form>
+
+    {% for u in users %}
+         <div class="card" style="width: 18rem;">
+            <a style="text-decoration: none" class="" href="{% url 'accounts:profile' u.pk %}">@{{ u.username }}</a>
+        </div>
+        {% empty %}
+        Пользователей пока нет
+    {% endfor %}
+{% endblock %}
